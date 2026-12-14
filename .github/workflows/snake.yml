@@ -97,7 +97,7 @@ jobs:
       # 一次性推送。build_dir 会整体替换 output 分支内容，
       # 所以全部产物必须在同一次推送里。
       - name: Push assets to output branch
-        uses: crazy-max/ghaction-github-pages@v5.0.0
+        uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
           target_branch: output
           build_dir: dist
